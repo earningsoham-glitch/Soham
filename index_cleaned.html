@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DIAMOND The Unisex Salon — Rajiv Gandhi Chowk, Bhandara</title>
+<meta content="DIAMOND The Unisex Salon, Rajiv Gandhi Chowk, Bhandara — premium hair, beard, facial and skin care for men and women. Walk in or book on WhatsApp." name="description"/>
+<meta content="#171513" name="theme-color"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23171513'/%3E%3Cpath d='M50 18 L78 42 L50 86 L22 42 Z' fill='none' stroke='%23c9a86a' stroke-width='4'/%3E%3Cpath d='M22 42 L78 42' stroke='%23c9a86a' stroke-width='3'/%3E%3Cpath d='M37 42 L50 18 L63 42' fill='none' stroke='%23c9a86a' stroke-width='3'/%3E%3C/svg%3E" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;family=Outfit:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --ink:#1b1815;
+  --bg:#f6f2ea;
+  --panel:#fffdf9;
+  --accent:#9a7b3f;       /* muted gold / diamond accent */
+  --accent-deep:#171513;  /* near-black secondary */
+  --line:#ddd5c3;         /* muted neutral border */
+  --muted:#6f675c;
+  --radius:2px;
+  --maxw:1180px;
+}
+
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:'Outfit',sans-serif;
+  font-weight:400;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.display{
+  font-family:'Playfair Display',serif;
+  font-weight:600;
+  letter-spacing:.01em;
+  margin:0;
+}
+a{color:inherit;text-decoration:none;}
+img{max-width:100%;display:block;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+.eyebrow{
+  font-size:.72rem;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--accent);
+  font-weight:600;
+}
+section{padding:90px 0;}
+@media (max-width:820px){section{padding:64px 0;}}
+@media (max-width:520px){section{padding:48px 0;}}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:14px 26px;
+  border-radius:var(--radius);
+  font-weight:600;
+  font-size:.95rem;
+  border:1.5px solid transparent;
+  cursor:pointer;
+  transition:transform .15s ease, background .2s ease, color .2s ease;
+  white-space:nowrap;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:#1f8f56;color:#fff;}
+.btn-primary:hover{background:#197a48;}
+.btn-outline{border-color:var(--accent-deep);color:var(--accent-deep);background:transparent;}
+.btn-outline:hover{background:var(--accent-deep);color:#fff;}
+.btn-gold{background:var(--accent);color:#fff;}
+.btn-gold:hover{background:#85692f;}
+.btn-sm{padding:9px 16px;font-size:.82rem;border-radius:var(--radius);}
+
+/* ===== motif: faceted diamond divider, used 5x ===== */
+.facet-divider{display:flex;justify-content:center;margin:0 auto;opacity:.85;}
+.facet-divider svg{display:block;}
+
+/* ===== header ===== */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,242,234,.93);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 24px;max-width:var(--maxw);margin:0 auto;gap:16px;
+}
+.logo{display:flex;align-items:center;gap:10px;}
+.logo-mark{width:34px;height:34px;flex:none;}
+.logo-text{display:flex;flex-direction:column;line-height:1.05;}
+.logo-text strong{font-family:'Playfair Display',serif;font-size:1.18rem;font-weight:700;letter-spacing:.02em;}
+.logo-text span{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+nav.links{display:flex;gap:28px;font-size:.92rem;font-weight:500;}
+nav.links a{position:relative;padding-bottom:4px;}
+nav.links a:hover{color:var(--accent);}
+.header-actions{display:flex;align-items:center;gap:10px;}
+.hamburger{display:none;background:none;border:none;cursor:pointer;padding:6px;}
+.hamburger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;}
+.mobile-menu{
+  display:none;flex-direction:column;gap:2px;
+  background:var(--panel);border-top:1px solid var(--line);
+}
+.mobile-menu a{padding:14px 24px;border-bottom:1px solid var(--line);font-size:.95rem;font-weight:500;}
+.mobile-menu.open{display:flex;}
+
+@media (max-width:820px){
+  nav.links{display:none;}
+  .header-actions .btn-text-label{display:none;}
+  .hamburger{display:block;}
+}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;
+  padding:70px 0 80px;
+  overflow:hidden;
+}
+.hero .wrap{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:56px;
+  align-items:center;
+}
+.hero-copy h1{
+  font-size:clamp(2.1rem,4.4vw,3.4rem);
+  line-height:1.12;
+  margin-bottom:18px;
+}
+.hero-copy h1 em{font-style:italic;color:var(--accent);}
+.hero-proof{font-size:.98rem;color:var(--muted);margin-bottom:30px;max-width:480px;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:22px;}
+.trust-micro{display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--muted);}
+.trust-micro svg{flex:none;}
+
+.hero-visual{
+  position:relative;
+  display:flex;justify-content:center;align-items:center;
+}
+.hero-frame{
+  position:relative;
+  width:100%;
+  max-width:380px;
+  border-radius:var(--radius);
+  overflow:hidden;
+  border:1px solid var(--line);
+  box-shadow:0 26px 50px -22px rgba(20,16,10,.35);
+  transform:rotate(-2deg);
+}
+.hero-frame img{width:100%;height:480px;object-fit:cover;}
+.hero-badge{
+  position:absolute;
+  bottom:-22px;left:-26px;
+  background:var(--accent-deep);
+  color:#f6f2ea;
+  padding:16px 20px;
+  border-radius:var(--radius);
+  transform:rotate(3deg);
+  box-shadow:0 14px 30px -10px rgba(0,0,0,.45);
+}
+.hero-badge strong{font-family:'Playfair Display',serif;font-size:1.5rem;display:block;}
+.hero-badge span{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:#c9a86a;}
+
+@media (max-width:1080px){
+  .hero .wrap{grid-template-columns:1fr;gap:40px;}
+  .hero-visual{order:-1;max-width:300px;margin:0 auto;}
+  .hero-frame{max-width:300px;}
+  .hero-frame img{height:340px;}
+}
+
+/* ===== trust strip ===== */
+.trust-strip{
+  background:var(--accent-deep);
+  color:#f6f2ea;
+  padding:0;
+}
+.trust-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+}
+.trust-item{
+  padding:34px 22px;
+  text-align:center;
+  border-right:1px solid rgba(246,242,234,.14);
+}
+.trust-item:last-child{border-right:none;}
+.trust-item strong{
+  display:block;font-family:'Playfair Display',serif;
+  font-size:clamp(1.6rem,3vw,2.2rem);color:var(--accent);
+}
+.trust-item span{font-size:.74rem;letter-spacing:.06em;color:#cfc8ba;}
+@media (max-width:820px){
+  .trust-grid{grid-template-columns:repeat(2,1fr);}
+  .trust-item{border-right:1px solid rgba(246,242,234,.14);border-bottom:1px solid rgba(246,242,234,.14);}
+}
+
+/* ===== section heads ===== */
+.section-head{margin-bottom:46px;max-width:620px;}
+.section-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin-top:10px;}
+.section-head p{color:var(--muted);margin-top:12px;font-size:1rem;}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+
+/* ===== services ===== */
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:22px;
+}
+.svc-card{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:28px 22px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  position:relative;
+  transition:box-shadow .2s ease, transform .2s ease;
+}
+.svc-card:hover{box-shadow:0 18px 34px -22px rgba(20,16,10,.3);transform:translateY(-3px);}
+.svc-card.big{grid-column:span 2;}
+.svc-icon{width:42px;height:42px;flex:none;}
+.svc-card h3{font-size:1.12rem;font-weight:600;font-family:'Playfair Display',serif;}
+.svc-card p.desc{color:var(--muted);font-size:.88rem;margin:0;flex:1;}
+.svc-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px;flex-wrap:wrap;}
+.svc-price{font-family:'Playfair Display',serif;font-weight:600;font-size:1.05rem;color:var(--accent-deep);}
+
+@media (max-width:1080px){
+  .services-grid{grid-template-columns:repeat(2,1fr);}
+  .svc-card.big{grid-column:span 2;}
+}
+@media (max-width:520px){
+  .services-grid{grid-template-columns:1fr;}
+  .svc-card.big{grid-column:span 1;}
+}
+
+/* ===== about ===== */
+.about-wrap{
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:60px;
+  align-items:start;
+}
+.about-card{
+  background:var(--accent-deep);
+  color:#f0ebe0;
+  border-radius:var(--radius);
+  padding:40px 32px;
+  position:relative;
+}
+.avatar-pair{display:flex;gap:-8px;margin-bottom:18px;}
+.avatar{
+  width:64px;height:64px;border-radius:50%;
+  background:linear-gradient(160deg,var(--accent),#7a5f2c);
+  color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif;font-weight:700;font-size:1.2rem;
+  border:2px solid #f0ebe0;
+}
+.avatar-pair .avatar:nth-child(2){margin-left:-18px;}
+.about-card h3{font-family:'Playfair Display',serif;font-size:1.3rem;color:#fff;margin-bottom:4px;}
+.about-card .role{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);}
+.diff-list{margin-top:26px;display:flex;flex-direction:column;gap:14px;}
+.diff-list div{display:flex;gap:10px;font-size:.9rem;color:#dad3c4;}
+.diff-list svg{flex:none;margin-top:3px;}
+
+.about-copy p{margin:0 0 18px 0;color:var(--ink);}
+.about-copy p:last-child{margin-bottom:0;}
+.about-copy .lede{font-family:'Playfair Display',serif;font-style:italic;font-size:1.2rem;color:var(--accent-deep);margin-bottom:22px;}
+
+@media (max-width:1080px){
+  .about-wrap{grid-template-columns:1fr;gap:36px;}
+}
+
+/* ===== gallery ===== */
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  grid-auto-rows:140px;
+  gap:14px;
+}
+.gallery-grid img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius);}
+.g1{grid-column:span 2;grid-row:span 2;}
+.g5{grid-row:span 2;}
+.g7{grid-column:span 2;}
+@media (max-width:820px){
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:130px;}
+  .g1{grid-column:span 2;grid-row:span 2;}
+  .g5{grid-row:span 1;}
+  .g7{grid-column:span 2;}
+}
+
+/* ===== testimonials ===== */
+.testi-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+.testi-card{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:28px 26px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+.testi-card:nth-child(2){transform:translateY(18px);}
+.stars{display:flex;gap:3px;}
+.testi-card p.quote{font-size:.95rem;color:var(--ink);margin:0;}
+.testi-foot{display:flex;align-items:center;gap:10px;margin-top:auto;}
+.testi-avatar{
+  width:38px;height:38px;border-radius:50%;
+  background:var(--accent-deep);color:#f6f2ea;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif;font-weight:700;font-size:.85rem;flex:none;
+}
+.testi-name{font-weight:600;font-size:.88rem;}
+.testi-loc{font-size:.76rem;color:var(--muted);}
+
+@media (max-width:1080px){
+  .testi-grid{grid-template-columns:1fr;}
+  .testi-card:nth-child(2){transform:none;}
+}
+
+/* ===== pricing ===== */
+.price-list{
+  border-top:1px solid var(--line);
+  max-width:760px;
+}
+.price-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:18px;
+  padding:18px 4px;
+  border-bottom:1px solid var(--line);
+}
+.price-row .name{font-weight:500;font-size:1rem;}
+.price-row .name span{display:block;font-size:.8rem;color:var(--muted);font-weight:400;margin-top:2px;}
+.price-row .amt{font-family:'Playfair Display',serif;font-weight:600;font-size:1.1rem;color:var(--accent-deep);white-space:nowrap;}
+.price-note{margin-top:20px;font-size:.84rem;color:var(--muted);}
+
+/* ===== contact ===== */
+.contact-wrap{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:start;
+}
+.map-frame{
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  height:340px;
+}
+.map-frame iframe{width:100%;height:100%;border:0;}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin:18px 0 26px;}
+.hours-grid .day{font-size:.9rem;color:var(--muted);}
+.hours-grid .time{font-size:.9rem;font-weight:500;text-align:right;}
+.contact-methods{display:flex;flex-direction:column;gap:14px;margin-top:10px;}
+.contact-method{display:flex;align-items:center;gap:12px;font-size:.92rem;}
+.contact-method svg{flex:none;}
+.contact-method a{font-weight:500;}
+.contact-method a:hover{color:var(--accent);}
+
+@media (max-width:1080px){
+  .contact-wrap{grid-template-columns:1fr;gap:34px;}
+}
+
+/* ===== footer ===== */
+footer{
+  background:var(--accent-deep);
+  color:#cfc8ba;
+  padding:60px 0 30px;
+}
+.footer-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:40px;
+  flex-wrap:wrap;
+  padding-bottom:40px;
+  border-bottom:1px solid rgba(246,242,234,.14);
+}
+.footer-brand strong{font-family:'Playfair Display',serif;color:#fff;font-size:1.4rem;}
+.footer-brand p{margin:6px 0 0;font-size:.86rem;color:#a39c8d;max-width:280px;}
+.footer-links{display:flex;gap:36px;flex-wrap:wrap;}
+.footer-col h4{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:#9b8f76;margin-bottom:14px;}
+.footer-col a{display:block;font-size:.88rem;margin-bottom:9px;color:#dad3c4;}
+.footer-col a:hover{color:var(--accent);}
+.footer-bottom{
+  display:flex;justify-content:space-between;align-items:center;
+  padding-top:24px;flex-wrap:wrap;gap:14px;
+}
+.footer-bottom .credit{font-size:.78rem;color:#807a6c;}
+.footer-cta{margin-top:30px;}
+
+/* ===== sticky mobile bar ===== */
+.sticky-bar{
+  display:none;
+  position:fixed;bottom:0;left:0;right:0;
+  z-index:60;
+  background:var(--panel);
+  border-top:1px solid var(--line);
+  padding:10px 14px;
+  gap:10px;
+  box-shadow:0 -8px 24px -10px rgba(0,0,0,.18);
+}
+.sticky-bar a{
+  flex:1;
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 10px;border-radius:var(--radius);
+  font-weight:600;font-size:.92rem;
+}
+.sticky-bar .call{background:var(--accent-deep);color:#fff;}
+.sticky-bar .wa{background:#1f8f56;color:#fff;}
+@media (max-width:768px){
+  .sticky-bar{display:flex;}
+  body{padding-bottom:74px;}
+}
+
+.section-divider-wrap{display:flex;justify-content:center;padding:8px 0;}
+
+::selection{background:var(--accent);color:#fff;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+</style>
+</head>
+<body>
+<!-- ============ HEADER ============ -->
+<header>
+<div class="nav-row">
+<a aria-label="DIAMOND The Unisex Salon home" class="logo" href="#top">
+<svg aria-hidden="true" class="logo-mark" viewbox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#171513" height="60" rx="2" width="60"></rect>
+<path d="M30 12 L46 26 L30 50 L14 26 Z" fill="none" stroke="#c9a86a" stroke-width="2.2"></path>
+<path d="M14 26 L46 26" stroke="#c9a86a" stroke-width="1.6"></path>
+<path d="M22 26 L30 12 L38 26" fill="none" stroke="#c9a86a" stroke-width="1.6"></path>
+</svg>
+<span class="logo-text"><strong>DIAMOND</strong><span>The Unisex Salon</span></span>
+</a>
+<nav class="links">
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="header-actions">
+<a class="btn btn-outline btn-sm" href="tel:+919226323701"><span class="btn-text-label">Call</span> 📞</a>
+<a class="btn btn-primary btn-sm" href="https://wa.me/919226323701?text=Hi%20Diamond%20Salon%2C%20I%20found%20you%20online%20and%20want%20to%20know%20more." rel="noopener" target="_blank">WhatsApp</a>
+<button aria-label="Toggle menu" class="hamburger" onclick="document.getElementById('mobileMenu').classList.toggle('open')">
+<span></span><span></span><span></span>
+</button>
+</div>
+</div>
+<div class="mobile-menu" id="mobileMenu">
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#testimonials">Reviews</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</div>
+</header>
+<main id="top">
+<!-- ============ HERO ============ -->
+<section class="hero">
+<div class="wrap">
+<div class="hero-copy">
+<p class="eyebrow">Rajiv Gandhi Chowk · Bhandara</p>
+<h1>Sharp cuts, calm facials, <em>one address</em> for the whole family.</h1>
+<p class="hero-proof">Run by brothers Ayush &amp; Piyush right in front of Dr. Sharma Hospital — two grooming chairs for men, a quiet corner for women's beauty care, no waiting around in the heat.</p>
+<div class="hero-cta">
+<a class="btn btn-primary" href="https://wa.me/919226323701?text=Hi%2C%20I%27d%20like%20to%20book%20an%20appointment%20at%20Diamond%20Salon." rel="noopener" target="_blank">
+<svg aria-hidden="true" fill="currentColor" height="18" viewbox="0 0 24 24" width="18"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.74.46 3.43 1.32 4.91L2 22l5.25-1.38a9.85 9.85 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13c-1.5 0-2.97-.4-4.24-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.15 8.15 0 0 1-1.25-4.35c0-4.51 3.67-8.18 8.19-8.18a8.13 8.13 0 0 1 8.18 8.18c0 4.51-3.68 8.22-8.09 8.22zm4.48-6.13c-.25-.12-1.46-.72-1.68-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.96-.15.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.21-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.02-.39.11-.51.12-.12.27-.31.4-.47.13-.15.18-.26.27-.43.09-.18.04-.33-.03-.46-.08-.13-.6-1.44-.82-1.97-.22-.51-.44-.44-.6-.45-.16 0-.34-.01-.52-.01-.18 0-.46.07-.7.32-.25.25-.94.92-.94 2.24 0 1.32.96 2.6 1.1 2.78.13.18 1.84 2.8 4.46 3.81 2.62 1.01 2.62.67 3.09.63.47-.04 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.23-.16-.48-.28z"></path></svg>
+          Book on WhatsApp
+        </a>
+<a class="btn btn-outline" href="tel:+919226323701">Call: 92263 23701</a>
+</div>
+<div class="trust-micro">
+<svg aria-hidden="true" fill="none" height="16" stroke="#1f8f56" stroke-width="2" viewbox="0 0 24 24" width="16"><path d="M20 6L9 17l-5-5"></path></svg>
+        Open daily, walk-ins welcome  ·  2 years serving Bhandara
+      </div>
+</div>
+<div class="hero-visual">
+<div class="hero-frame">
+<img alt="Barber giving a precise haircut at Diamond Unisex Salon" loading="lazy" src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800&amp;auto=format&amp;fit=crop"/>
+</div>
+<div class="hero-badge">
+<strong>2★</strong>
+<span>Brothers, One Chair Each</span>
+</div>
+</div>
+</div>
+</section>
+<div class="section-divider-wrap">
+<svg aria-hidden="true" height="20" viewbox="0 0 160 20" width="160">
+<path d="M0 10 Q20 0 40 10 Q60 20 80 10 Q100 0 120 10 Q140 20 160 10" fill="none" stroke="#c9a86a" stroke-width="1.4"></path>
+</svg>
+</div>
+<!-- ============ TRUST STRIP ============ -->
+<section aria-label="Why customers trust us" class="trust-strip">
+<div class="wrap" style="padding-top:0;padding-bottom:0;">
+<div class="trust-grid">
+<div class="trust-item"><strong>2 yrs</strong><span>Serving Bhandara</span></div>
+<div class="trust-item"><strong>10+</strong><span>Services Under One Roof</span></div>
+<div class="trust-item"><strong>2</strong><span>Skilled Brother-Owners</span></div>
+<div class="trust-item"><strong>9–9</strong><span>Open Every Single Day</span></div>
+</div>
+</div>
+</section>
+<!-- ============ SERVICES ============ -->
+<section id="services">
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow">What We Do</p>
+<h2>Services for him, her, and everyone in between.</h2>
+<p>Every service below is priced honestly and finished properly — no rushing you out for the next customer.</p>
+</div>
+<div class="services-grid">
+<div class="svc-card">
+<svg class="svc-icon" fill="none" stroke="#9a7b3f" stroke-width="1.8" viewbox="0 0 48 48"><path d="M14 14a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"></path><path d="M14 34a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"></path><path d="M38 10L17 31"></path><path d="M22 26l16 16"></path><path d="M17 24L38 38"></path></svg>
+<h3>Hair Cut</h3>
+<p class="desc">Classic, fade, crop or kids' cuts — styled to face shape, not a fixed template.</p>
+<div class="svc-foot">
+<span class="svc-price">₹100 onwards</span>
+<a class="btn btn-gold btn-sm" href="https://wa.me/919226323701?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Hair%20Cut." rel="noopener" target="_blank">Book</a>
+</div>
+</div>
+<div class="svc-card">
+<svg class="svc-icon" fill="none" stroke="#9a7b3f" stroke-width="1.8" viewbox="0 0 48 48"><path d="M8 30c4-10 10-18 16-18s12 8 16 18"></path><path d="M14 30c2-6 6-10 10-10s8 4 10 10"></path><circle cx="24" cy="38" fill="#9a7b3f" r="2.4" stroke="none"></circle></svg>
+<h3>Hair Styling</h3>
+<p class="desc">Party-ready blow-dry, ironing and styled looks for events and everyday wear.</p>
+<div class="svc-foot">
+<span class="svc-price">₹150 onwards</span>
+<a class="btn btn-gold btn-sm" href="https://wa.me/919226323701?text=Hi%2C%20I%27d%20like%20to%20book%20Hair%20Styling." rel="noopener" target="_blank">Book</a>
+</div>
+</div>
+<div class="svc-card">
+<svg class="svc-icon" fill="none" stroke="#9a7b3f" stroke-width="1.8" viewbox="0 0 48 48"><path d="M14 18c0-6 4-10 10-10s10 4 10 10v8c0 8-6 14-10 14s-10-6-10-14z"></path><path d="M18 30h12"></path></svg>
+<h3>Beard Trimming &amp; Grooming</h3>
+<p class="desc">Shape-ups, fades and hot-towel finish for a clean, sharp jawline.</p>
+<div class="svc-foot">
+<span class="svc-price">₹80 onwards</span>
+<a class="btn btn-gold btn-sm" href="https://wa.me/919226323701?text=Hi%2C%20I%27d%20like%20to%20book%20Beard%20Trimming." rel="noopener" target="_blank">Book</a>
+</div>
+</div>
+<div class="svc-card">
+<svg class="svc-icon" fill="none" stroke="#9a7b3f" stroke-width="1.8" viewbox="0 0 48 48"><path d="M24 8c-2 4-2 6 0 8s2 4 0 8-2 4 0 8" stroke-linecap="round"></path><path d="M14 16c8 4 12 4 20 0"></path><path d="M14 32c8-4 12-4 20 0"></path></svg>
+<h3>Hair Wash</h3>
+<p class="desc">Gentle cleanse with quality shampoo, finished with a relaxing head massage.</p>
+<div class="svc-foot">
+<span class="svc-price">₹50 onwards</span>
+<a class="btn btn-gold btn-sm" href="https://wa.me/919226323701?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Hair%20Wash." rel="noopener" target="_blank">Book</a>
+</div>
+</div>
+<div class="svc-card big">
+<svg class="svc-icon" fill="none" stroke="#9a7b3f" stroke-width="1.8" viewbox="0 0 48 48"><circle cx="24" cy="22" r="12"></circle><path d="M24 4v4M24 36v4M6 22h4M38 22h4M11 9l3 3M37 9l-3 3"></path></svg>
+<h3>Facial &amp; Clean-Up</h3>
+<p class="desc">De-tan, brightening and deep clean-up facials suited to Bhandara's heat and dust — leaves skin fresh without that tight, stripped feeling.</p>
+<div class="svc-foot">
+<span class="svc-price">₹250 onwards</span>
+<a class="btn btn-gold btn-sm" href="https://wa.me/919226323701?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Facial%20%2F%20Clean-Up." rel="noopener" target="_blank">Book</a>
+</div>
+</div>
+<div class="svc-card">
+<svg class="svc-icon" fill="none" stroke="#9a7b3f" stroke-width="1.8" viewbox="0 0 48 48"><rect height="20" rx="2" width="28" x="10" y="14"></rect><path d="M10 20h28"></path><circle cx="24" cy="27" r="3"></circle></svg>
+<h3>Skin Care Treatments</h3>
+<p class="desc">Targeted treatments for acne marks, tan lines and dull skin, men and women both.</p>
+<div class="svc-foot">
+<span class="svc-price">₹300 onwards</span>
+<a class="btn btn-gold btn-sm" href="https://wa.me/919226323701?text=Hi%2C%20I%27d%20like%20to%20know%20about%20Skin%20Care%20Treatments." rel="noopener" target="_blank">Book</a>
+</div>
+</div>
+<div class="svc-card">
+<svg class="svc-icon" fill="none" stroke="#9a7b3f" stroke-width="1.8" viewbox="0 0 48 48"><path d="M24 6c-8 6-14 14-14 21a14 14 0 0 0 28 0c0-7-6-15-14-21z"></path></svg>
+<h3>Hair Spa</h3>
+<p class="desc">Deep conditioning spa to repair dryness and frizz from dust, sun and hard water.</p>
+<div class="svc-foot">
+<span class="svc-price">₹400 onwards</span>
+<a class="btn btn-gold btn-sm" href="https://wa.me/919226323701?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Hair%20Spa." rel="noopener" target="_blank">Book</a>
+</div>
+</div>
+<div class="svc-card">
+<svg class="svc-icon" fill="none" stroke="#9a7b3f" stroke-width="1.8" viewbox="0 0 48 48"><path d="M24 30c8 0 14-6 14-14H10c0 8 6 14 14 14z"></path><path d="M16 30v8M32 30v8M12 38h24"></path></svg>
+<h3>Beauty &amp; Unisex Services</h3>
+<p class="desc">Waxing, threading, manicure-pedicure and bridal-ready packages by request.</p>
+<div class="svc-foot">
+<span class="svc-price">Ask for rates</span>
+<a class="btn btn-gold btn-sm" href="https://wa.me/919226323701?text=Hi%2C%20I%27d%20like%20to%20know%20rates%20for%20Beauty%20%26%20Unisex%20Services." rel="noopener" target="_blank">Ask</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="section-divider-wrap">
+<svg aria-hidden="true" height="20" viewbox="0 0 160 20" width="160">
+<path d="M0 10 Q20 0 40 10 Q60 20 80 10 Q100 0 120 10 Q140 20 160 10" fill="none" stroke="#c9a86a" stroke-width="1.4"></path>
+</svg>
+</div>
+<!-- ============ ABOUT ============ -->
+<section id="about">
+<div class="wrap about-wrap">
+<div class="about-card">
+<div class="avatar-pair">
+<div class="avatar">AC</div>
+<div class="avatar">PC</div>
+</div>
+<h3>Ayush &amp; Piyush Chawke</h3>
+<p class="role">Owners &amp; Stylists</p>
+<div class="diff-list">
+<div>
+<svg fill="none" height="16" stroke="#c9a86a" stroke-width="2" viewbox="0 0 24 24" width="16"><path d="M20 6L9 17l-5-5"></path></svg>
+<span>Two chairs, two brothers — no apprentice practising on you</span>
+</div>
+<div>
+<svg fill="none" height="16" stroke="#c9a86a" stroke-width="2" viewbox="0 0 24 24" width="16"><path d="M20 6L9 17l-5-5"></path></svg>
+<span>Men's grooming and women's beauty care under one roof</span>
+</div>
+<div>
+<svg fill="none" height="16" stroke="#c9a86a" stroke-width="2" viewbox="0 0 24 24" width="16"><path d="M20 6L9 17l-5-5"></path></svg>
+<span>Right opposite Dr. Sharma Hospital — easy to spot, easy to park</span>
+</div>
+<div>
+<svg fill="none" height="16" stroke="#c9a86a" stroke-width="2" viewbox="0 0 24 24" width="16"><path d="M20 6L9 17l-5-5"></path></svg>
+<span>Open all 7 days, 9 AM to 9 PM, no surprise holidays</span>
+</div>
+<div>
+<svg fill="none" height="16" stroke="#c9a86a" stroke-width="2" viewbox="0 0 24 24" width="16"><path d="M20 6L9 17l-5-5"></path></svg>
+<span>Fresh tools and hygienic towels for every single customer</span>
+</div>
+</div>
+</div>
+<div class="about-copy">
+<p class="eyebrow">Our Story</p>
+<h2 style="margin:10px 0 20px;">Two brothers, one chair each, and a name that had to mean something.</h2>
+<p class="lede">"Our father always said — whatever you do, do it so well that it shines like a diamond. That's where the name came from."</p>
+<p>We started Diamond two years ago in a small rented space near Rajiv Gandhi Chowk, right across from Dr. Sharma Hospital. Piyush had trained in Nagpur for three years before that, and I had been cutting hair for our neighbours since college on a stool in our courtyard. When we finally opened our own door, our mother came and did the first aarti at the entrance — that photo still hangs near our mirror.</p>
+<p>What makes us different is simple: we didn't want to be "just a men's salon" or "just a beauty parlour." Bhandara families wanted one place they could trust for the husband's beard trim and the wife's facial on the same Sunday morning, without going to two different shops across town. That's exactly what we built — and two years in, most of our regulars still come because someone's mother, sister or colleague sent them to us first.</p>
+</div>
+</div>
+</section>
+<!-- ============ GALLERY ============ -->
+<section id="gallery" style="background:var(--panel);">
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow">Inside Diamond</p>
+<h2>A peek before you walk in.</h2>
+</div>
+<div class="gallery-grid">
+<img alt="Salon interior with styling chairs" class="g1" loading="lazy" src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=800&amp;auto=format&amp;fit=crop"/>
+<img alt="Beard trimming in progress" loading="lazy" src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=800&amp;auto=format&amp;fit=crop"/>
+<img alt="Hair styling tools laid out" loading="lazy" src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=800&amp;auto=format&amp;fit=crop"/>
+<img alt="Facial treatment session" class="g5" loading="lazy" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&amp;auto=format&amp;fit=crop"/>
+<img alt="Hair wash basin station" loading="lazy" src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=800&amp;auto=format&amp;fit=crop"/>
+<img alt="Finished haircut result" loading="lazy" src="https://images.unsplash.com/photo-1503951914875-65334c4f76df?w=800&amp;auto=format&amp;fit=crop"/>
+<img alt="Salon front counter and mirror wall" class="g7" loading="lazy" src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800&amp;auto=format&amp;fit=crop"/>
+</div>
+</div>
+</section>
+<div class="section-divider-wrap">
+<svg aria-hidden="true" height="20" viewbox="0 0 160 20" width="160">
+<path d="M0 10 Q20 0 40 10 Q60 20 80 10 Q100 0 120 10 Q140 20 160 10" fill="none" stroke="#c9a86a" stroke-width="1.4"></path>
+</svg>
+</div>
+<!-- ============ TESTIMONIALS ============ -->
+<section id="testimonials">
+<div class="wrap">
+<div class="section-head center" style="margin:0 auto 56px;">
+<p class="eyebrow">From Our Regulars</p>
+<h2>What Bhandara is saying.</h2>
+</div>
+<div class="testi-grid">
+<div class="testi-card">
+<div class="stars">
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+</div>
+<p class="quote">Beard shaping by Piyush bhai is on point every single time, never asks me what I want twice. Been going for almost a year now.</p>
+<div class="testi-foot">
+<div class="testi-avatar">RK</div>
+<div><div class="testi-name">Rohit Kale</div><div class="testi-loc">Civil Lines, Bhandara</div></div>
+</div>
+</div>
+<div class="testi-card">
+<div class="stars">
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+</div>
+<p class="quote">Took my mother-in-law for a facial before a wedding and they were so patient with her, explained every product. Skin was glowing by evening, didn't feel like a rushed job at all.</p>
+<div class="testi-foot">
+<div class="testi-avatar">SP</div>
+<div><div class="testi-name">Sonal Pawar</div><div class="testi-loc">Rajiv Gandhi Chowk</div></div>
+</div>
+</div>
+<div class="testi-card">
+<div class="stars">
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+<svg fill="#c9a86a" height="16" viewbox="0 0 24 24" width="16"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"></path></svg>
+</div>
+<p class="quote">Good thing is they reply fast on WhatsApp, booked a slot in two minutes flat on a Sunday evening. Hair spa was worth every rupee, my hair stopped frizzing for once.</p>
+<div class="testi-foot">
+<div class="testi-avatar">MD</div>
+<div><div class="testi-name">Manisha Deshmukh</div><div class="testi-loc">Bharatwada, Bhandara</div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ============ PRICING ============ -->
+<section id="pricing" style="background:var(--panel);">
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow">Transparent Pricing</p>
+<h2>No hidden charges, no surprise add-ons.</h2>
+<p>Exact rates may vary slightly with hair length or skin condition — we'll always confirm before starting.</p>
+</div>
+<div class="price-list">
+<div class="price-row">
+<div class="name">Hair Cut<span>Men &amp; kids, classic or styled</span></div>
+<div class="amt">₹100 – ₹250</div>
+</div>
+<div class="price-row">
+<div class="name">Hair Styling<span>Blow-dry, ironing, event looks</span></div>
+<div class="amt">₹150 – ₹500</div>
+</div>
+<div class="price-row">
+<div class="name">Beard Trim &amp; Grooming<span>Shape-up with hot towel</span></div>
+<div class="amt">₹80 – ₹200</div>
+</div>
+<div class="price-row">
+<div class="name">Hair Wash<span>With massage</span></div>
+<div class="amt">₹50 – ₹100</div>
+</div>
+<div class="price-row">
+<div class="name">Facial / Clean-Up<span>De-tan, brightening, deep clean</span></div>
+<div class="amt">₹250 – ₹800</div>
+</div>
+<div class="price-row">
+<div class="name">Skin Care Treatments<span>Targeted, by skin type</span></div>
+<div class="amt">₹300 – ₹900</div>
+</div>
+<div class="price-row">
+<div class="name">Hair Spa<span>Deep conditioning therapy</span></div>
+<div class="amt">₹400 – ₹1,000</div>
+</div>
+<div class="price-row">
+<div class="name">Beauty &amp; Unisex Services<span>Waxing, threading, bridal &amp; more</span></div>
+<div class="amt">On request</div>
+</div>
+</div>
+<p class="price-note">Ask us on WhatsApp for today's exact rate — we'll quote it before you even walk in.</p>
+</div>
+</section>
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+<div class="wrap contact-wrap">
+<div>
+<p class="eyebrow">Find Us</p>
+<h2 style="margin:10px 0 20px;">Right in front of Dr. Sharma Hospital.</h2>
+<div class="map-frame">
+<iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=In%20Front%20of%20Dr.%20Sharma%20Hospital%2C%20Rajiv%20Gandhi%20Chowk%2C%20Bhandara%2C%20Maharashtra&amp;output=embed" title="Map to DIAMOND The Unisex Salon"></iframe>
+</div>
+</div>
+<div>
+<p class="eyebrow">Hours &amp; Contact</p>
+<h2 style="margin:10px 0 6px;">We're open every day.</h2>
+<div class="hours-grid">
+<div class="day">Monday – Friday</div><div class="time">9:00 AM – 9:00 PM</div>
+<div class="day">Saturday</div><div class="time">9:00 AM – 9:00 PM</div>
+<div class="day">Sunday</div><div class="time">9:00 AM – 9:00 PM</div>
+</div>
+<div class="contact-methods">
+<div class="contact-method">
+<svg fill="none" height="18" stroke="#9a7b3f" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1 .36 1.97.67 2.91a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.94.31 1.91.54 2.91.67A2 2 0 0 1 22 16.92z"></path></svg>
+<span>Ayush: <a href="tel:+919226323701">92263 23701</a>  |  Piyush: <a href="tel:+917972423458">79724 23458</a></span>
+</div>
+<div class="contact-method">
+<svg fill="none" height="18" stroke="#1f8f56" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+<a href="https://wa.me/919226323701?text=Hi%2C%20I%27d%20like%20to%20book%20an%20appointment%20at%20Diamond%20Salon." rel="noopener" target="_blank">WhatsApp us directly</a>
+</div>
+<div class="contact-method">
+<svg fill="none" height="18" stroke="#9a7b3f" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+<span>In Front of Dr. Sharma Hospital, Rajiv Gandhi Chowk, Bhandara, Maharashtra</span>
+</div>
+<div class="contact-method">
+<svg fill="none" height="18" stroke="#9a7b3f" stroke-width="2" viewbox="0 0 24 24" width="18"><rect height="20" rx="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="#9a7b3f" r="1" stroke="none"></circle></svg>
+<a href="https://instagram.com/diamond__the_unisex_saloon" rel="noopener" target="_blank">@diamond__the_unisex_saloon</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- ============ FOOTER ============ -->
+<footer>
+<div class="wrap">
+<div class="footer-top">
+<div class="footer-brand">
+<strong>DIAMOND The Unisex Salon</strong>
+<p>Premium grooming and beauty care for everyone, right at Rajiv Gandhi Chowk, Bhandara.</p>
+</div>
+<div class="footer-links">
+<div class="footer-col">
+<h4>Explore</h4>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#pricing">Pricing</a>
+</div>
+<div class="footer-col">
+<h4>Reach Us</h4>
+<a href="tel:+919226323701">Call Ayush</a>
+<a href="tel:+917972423458">Call Piyush</a>
+<a href="https://instagram.com/diamond__the_unisex_saloon" rel="noopener" target="_blank">Instagram</a>
+</div>
+</div>
+</div>
+<div class="footer-cta">
+<a class="btn btn-primary" href="https://wa.me/919226323701?text=Hi%2C%20I%27d%20like%20to%20book%20an%20appointment%20at%20Diamond%20Salon." rel="noopener" target="_blank">Chat With Us on WhatsApp</a>
+</div>
+<div class="footer-bottom">
+<span class="credit">© <span id="year"></span> DIAMOND The Unisex Salon. All rights reserved.</span>
+
+</div>
+</div>
+</footer>
+<!-- ============ STICKY MOBILE BAR ============ -->
+<div class="sticky-bar">
+<a class="call" href="tel:+919226323701">
+<svg fill="none" height="17" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="17"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1 .36 1.97.67 2.91a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.94.31 1.91.54 2.91.67A2 2 0 0 1 22 16.92z"></path></svg>
+    Call
+  </a>
+<a class="wa" href="https://wa.me/919226323701?text=Hi%2C%20I%27d%20like%20to%20book%20an%20appointment%20at%20Diamond%20Salon." rel="noopener" target="_blank">
+<svg fill="currentColor" height="17" viewbox="0 0 24 24" width="17"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.74.46 3.43 1.32 4.91L2 22l5.25-1.38a9.85 9.85 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"></path></svg>
+    WhatsApp
+  </a>
+</div>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
